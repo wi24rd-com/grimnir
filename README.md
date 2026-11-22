@@ -2,7 +2,7 @@
 
 *Mask. Share. Restore.*
 
-[![CI](https://github.com/wi24rd-com/grimnir/actions/workflows/ci.yml/badge.svg)](https://github.com/wi24rd-com/grimnir/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) ![Platform: macOS, Apple silicon](https://img.shields.io/badge/platform-macOS%20%28Apple%20silicon%29-lightgrey)
+[![CI](https://github.com/wi24rd-com/grimnir/actions/workflows/ci.yml/badge.svg)](https://github.com/wi24rd-com/grimnir/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) ![Platform: macOS, Apple silicon](https://img.shields.io/badge/platform-macOS%20%28Apple%20silicon%29-lightgrey) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fwi24rd-com%2Fmimir-wi24rd%2Fdata%2Fbadges%2Fdownloads-grimnir.json)](https://wi24rd-com.github.io/mimir-wi24rd/)
 
 ![Wi24rd Grimnir](docs/banner.jpg)
 
